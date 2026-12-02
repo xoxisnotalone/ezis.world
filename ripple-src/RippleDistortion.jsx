@@ -191,11 +191,25 @@ const RippleDistortion = ({
       window.matchMedia &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    const renderer = new Renderer({
-      alpha: false,
-      antialias: false,
-      dpr: Math.min(window.devicePixelRatio || 1, 2)
-    });
+    let renderer;
+    try {
+      renderer = new Renderer({
+        alpha: false,
+        antialias: false,
+        dpr: Math.min(window.devicePixelRatio || 1, 2)
+      });
+    } catch {
+      mount.style.backgroundImage = `url(${JSON.stringify(src)})`;
+      mount.style.backgroundPosition = 'center';
+      mount.style.backgroundSize = 'contain';
+      mount.style.backgroundRepeat = 'no-repeat';
+      return () => {
+        mount.style.backgroundImage = '';
+        mount.style.backgroundPosition = '';
+        mount.style.backgroundSize = '';
+        mount.style.backgroundRepeat = '';
+      };
+    }
     const gl = renderer.gl;
     gl.clearColor(0, 0, 0, 1);
     const canvas = gl.canvas;
