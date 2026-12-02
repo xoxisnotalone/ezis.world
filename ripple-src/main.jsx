@@ -6,7 +6,13 @@ import './style.css';
 function App() {
   return (
     <main>
-      <header><span>20.09.2026</span><span>06:13 — EARTH</span></header>
+      <header>
+        <span>20.09.2026</span>
+        <a className="invitation-link" href="/entering-the-world/">
+          Invitation · 5 Dec <span aria-hidden="true">↗</span>
+        </a>
+        <span>06:13 — EARTH</span>
+      </header>
       <section className="center">
         <div className="name">
           <RippleDistortion
