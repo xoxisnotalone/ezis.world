@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Join us in Gent on Saturday 5 December to celebrate Ezis with live music, light installations, food and drinks.">
+  <title>Entering the world · Ezis</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f5ef;
+      --ink: #171717;
+      --accent: #e6eea4;
+      --rule: #a7a79b;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); }
+    a { color: inherit; text-underline-offset: .25em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    [hidden] { display: none !important; }
+
+    .invitation {
+      width: min(100%, 1512px);
+      margin: 0 auto;
+      padding: clamp(18px, 4vw, 56px);
+    }
+
+    .masthead, .signoff {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: .68rem;
+      line-height: 1.5;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    .masthead { margin-bottom: clamp(16px, 2.75vw, 36px); }
+    .masthead a { text-decoration: none; }
+    .masthead a:hover { text-decoration: underline; }
+
+    .spread {
+      display: grid;
+      grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+      gap: clamp(24px, 4vw, 64px);
+      align-items: start;
+    }
+
+    .poster {
+      display: grid;
+      grid-template-rows: 1fr auto;
+      border-top: 1px solid var(--ink);
+      padding-top: clamp(10px, 2vw, 28px);
+    }
+
+    .lettering {
+      display: block;
+      align-self: center;
+      width: 100%;
+      height: auto;
+      margin: clamp(8px, 2vw, 36px) 0;
+    }
+
+    h1 {
+      margin: 0;
+      padding-top: clamp(14px, 2vw, 24px);
+      border-top: 1px solid var(--rule);
+      font-size: clamp(1.75rem, 4.65vw, 5rem);
+      line-height: .96;
+      font-weight: 500;
+      letter-spacing: -.065em;
+    }
+
+    .event { border-top: 1px solid var(--ink); }
+    .event > * { padding-block: 16px; }
+    .event > * + * { border-top: 1px solid var(--rule); }
+
+    .event p { margin: 0; }
+    .event .invitation-copy p + p { margin-top: 1em; }
+    .invitation-copy, .rsvp {
+      font-size: clamp(1rem, 1.25vw, 1.1rem);
+      line-height: 1.55;
+    }
+
+    .when { display: block; margin-bottom: 4px; }
+    address { font-style: normal; }
+    .directions { display: inline-block; margin-top: 8px; font-size: .8rem; }
+    .rsvp .button { margin-top: 14px; }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 46px;
+      padding: 9px 14px;
+      border: 1px solid var(--ink);
+      background: var(--accent);
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .button:hover { background: var(--ink); color: var(--paper); }
+    .button:focus-visible { outline-color: var(--ink); }
+    .note { margin: 0; color: #4a4b41; font-size: .8rem; line-height: 1.4; }
+    .stream h2 { margin: 0 0 5px; font-size: .68rem; font-weight: 500; text-transform: uppercase; letter-spacing: .09em; }
+    .signoff { border-top: 1px solid var(--rule); padding-top: 14px; margin-top: clamp(18px, 4vw, 56px); }
+    .signoff span:first-child { white-space: nowrap; }
+    .signoff span:last-child { text-align: right; }
+
+    @media (max-width: 700px) {
+      .spread { grid-template-columns: 1fr; gap: 22px; }
+      h1 { font-size: clamp(2rem, 8.5vw, 3.8rem); }
+      .event > * { padding-block: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="invitation">
+    <header class="masthead">
+      <a href="/">← Ezis.world</a>
+      <span>Ezis Gunst Van Daele</span>
+    </header>
+
+    <div class="spread">
+      <div class="poster">
+        <img class="lettering" src="/ezis-name.png" width="2480" height="1169" alt="Ezis in metallic ribbon lettering">
+        <h1>Entering the world.</h1>
+      </div>
+
+      <div class="event">
+        <div class="invitation-copy">
+          <p>On Saturday 5 December, we’re opening our doors to celebrate his artistic birth. Come spend the afternoon and evening with us, with live music, light installations, and food and drinks to share.</p>
+          <p>We’d love you to help shape the gathering. Read a poem, play a song, bring something you’ve made, bake a cake, or prepare a few bites. If you have an idea, even a half-formed one, we’d love to hear it. And if you’d simply like to come and be there, you’re just as welcome.</p>
+        </div>
+
+        <div>
+          <strong class="when"><time datetime="2026-12-05">Saturday 5 December</time> · <time datetime="2026-12-05T16:00:00+01:00">16:00</time>–<time datetime="2026-12-05T22:00:00+01:00">22:00</time></strong>
+          <address>Mosgaverstraat 6, 9031 Gent</address>
+          <a class="directions" href="https://www.google.com/maps/search/?api=1&amp;query=Mosgaverstraat%206%2C%209031%20Gent">Get directions</a>
+        </div>
+
+        <div class="rsvp">
+          <p>Tap <strong>I’m coming</strong> to let us know you’ll be there. If you’d like to contribute, you can tell us what you have in mind in the same message.</p>
+          <a class="button" href="mailto:liselotte_van_daele@hotmail.com?subject=RSVP%20%E2%80%94%20Entering%20the%20world&amp;body=Hi%20Liselotte%20and%20Sam%2C%0D%0A%0D%0AI%E2%80%99ll%20be%20there%20on%205%20December%21%0D%0A%0D%0AName%28s%29%3A%0D%0ANumber%20of%20guests%3A%0D%0AWhat%20I%E2%80%99d%20like%20to%20contribute%20%28optional%29%3A%0D%0A">I’m coming</a>
+        </div>
+
+        <section class="stream">
+          <h2>Livestream</h2>
+          <p class="note" id="stream-note">If we go live, we’ll share the link here.</p>
+          <a class="button" id="stream-link" hidden>Watch the livestream</a>
+        </section>
+      </div>
+    </div>
+
+    <footer class="signoff">
+      <span>Liselotte &amp; Sam</span>
+      <span>The world, slightly rearranged.</span>
+    </footer>
+  </main>
+  <script>
+    // Set this to the public viewing link once a livestream is confirmed.
+    const streamUrl = '';
+
+    if (streamUrl) {
+      const streamLink = document.querySelector('#stream-link');
+      streamLink.href = streamUrl;
+      streamLink.hidden = false;
+      document.querySelector('#stream-note').hidden = true;
+    }
+  </script>
+</body>
+</html>
